@@ -1,0 +1,25 @@
+{"q": "What was the meal per diem in March 2023?", "expect_chunk": "travel-policy@v1#2.1", "expect_in_answer": ["$50"], "forbid_in_answer": ["$65", "$75"]}
+{"q": "What is the meal per diem?", "expect_chunk": "travel-policy@v3#2.1", "expect_in_answer": ["$75"], "forbid_in_answer": ["$50", "$65"]}
+{"q": "What was the daily meal allowance on 2024-02-10?", "expect_chunk": "travel-policy@v2#2.1", "expect_in_answer": ["$65"]}
+{"q": "What was the hotel cap in 2024?", "expect_chunk": "travel-policy@v2#2.2", "expect_in_answer": ["$210"], "forbid_in_answer": ["$180", "$225"]}
+{"q": "What is the nightly hotel limit in London?", "expect_chunk": "travel-policy@v3#2.2", "expect_in_answer": ["$300"]}
+{"q": "Could I fly business class on a 9-hour flight in May 2024?", "expect_chunk": "travel-policy@v2#3.2", "expect_in_answer": ["business class is permitted"], "forbid_in_answer": ["suspended"]}
+{"q": "Could I fly business class on a 9-hour flight in November 2024?", "expect_chunk": "finance-memo-2024-09@v1#1", "expect_in_answer": ["suspended"]}
+{"q": "Was business class allowed on long flights as of February 1, 2025?", "expect_chunk": "finance-memo-2024-09@v1#1", "expect_in_answer": ["suspended"]}
+{"q": "Can I fly business class on a long-haul flight?", "expect_chunk": "travel-policy@v3#3.2", "expect_in_answer": ["Vice President"], "forbid_in_answer": ["suspended"]}
+{"q": "Can I fly business class on a long-haul flight in April 2025?", "expect_chunk": "travel-policy@v2#3.2", "expect_in_answer": ["8 hours"], "forbid_in_answer": ["suspended", "Vice President"]}
+{"q": "How many days do I have to submit an expense report as of June 2024?", "expect_chunk": "travel-policy@v2#4.2", "expect_in_answer": ["45 days"], "expect_conflict": true}
+{"q": "What is the deadline for submitting expense claims?", "expect_chunk": "travel-policy@v3#4.2", "expect_in_answer": ["30 days"], "expect_conflict": true}
+{"q": "What was the expense claim deadline in 2023?", "expect_chunk": "travel-policy@v1#4.2", "expect_in_answer": ["60 days"], "expect_conflict": false}
+{"q": "Do I need receipts for a $10 taxi?", "expect_chunk": "travel-policy@v3#4.1", "expect_in_answer": ["every expense"]}
+{"q": "Did I need a receipt for a $10 taxi in 2023?", "expect_chunk": "travel-policy@v1#4.1", "expect_in_answer": ["$25"]}
+{"q": "Should I take the train for a 300 km trip?", "expect_chunk": "travel-policy@v3#3.3", "expect_in_answer": ["rail"]}
+{"q": "How long is parental leave?", "expect_chunk": "leave-policy@v2#3", "expect_in_answer": ["16 weeks"], "expect_conflict": true}
+{"q": "How long was parental leave in 2024?", "expect_chunk": "leave-policy@v1#3", "expect_in_answer": ["12 weeks"], "forbid_in_answer": ["16 weeks"], "expect_conflict": false}
+{"q": "How much annual leave could I carry over in 2024?", "expect_chunk": "leave-policy@v1#2", "expect_in_answer": ["5 days"], "expect_conflict": false}
+{"q": "How many days of annual leave do I get?", "expect_chunk": "leave-policy@v2#1", "expect_in_answer": ["22 days"], "expect_conflict": true}
+{"q": "How many sick days do I get?", "expect_chunk": "leave-policy@v2#4", "expect_in_answer": ["12 days"]}
+{"q": "Is there volunteering leave?", "expect_chunk": "leave-policy@v2#5", "expect_in_answer": ["2 days"]}
+{"q": "What changed in the hotel cap between 2023 and August 2025?", "expect_mode": "diff", "expect_in_answer": ["$180", "$225"]}
+{"q": "How has the per diem changed since 2023?", "expect_mode": "diff", "expect_in_answer": ["$50", "$75"]}
+{"q": "How did parental leave change between 2024 and 2025?", "expect_mode": "diff", "expect_in_answer": ["12 weeks", "16 weeks"]}

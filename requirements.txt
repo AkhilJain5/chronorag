@@ -1,0 +1,6 @@
+# Core runtime dependency. Optional extras are defined in pyproject.toml:
+#   pip install -e ".[llm]"     Claude answers (anthropic)
+#   pip install -e ".[dense]"   sentence-transformers embeddings
+#   pip install -e ".[server]"  FastAPI HTTP API
+#   pip install -e ".[dev]"     pytest + httpx for the test suite
+numpy>=1.24

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChronoRAG</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="claude:search" content="ChronoRAG is a time-aware question-answering app over versioned documents such as policies and their amendments. Ask a question with or without a date and get a cited answer for that moment, with overridden sections, conflicting sources and a per-sentence citation check shown. It has a document timeline, a version-by-version section explorer, a saved question history, a library for adding or uploading documents, and an evaluation scorecard. Similar to a retrieval-augmented generation (RAG) demo or policy assistant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<claude-header>
+  <a class="brand" href="#ask"><svg class="logo" viewBox="0 0 128 128" width="28" height="28" aria-hidden="true"><g transform="translate(0 0) scale(1.0)">
+<rect width="128" height="128" rx="30" fill="#141414"/>
+<rect x="1" y="1" width="126" height="126" rx="29" fill="none" stroke="#ffffff" stroke-opacity=".09" stroke-width="2"/>
+<rect x="22" y="34" width="34" height="14" rx="7" fill="#4b4b4b"/>
+<rect x="60" y="34" width="46" height="14" rx="7" fill="#f4f4f4"/>
+<rect x="22" y="57" width="58" height="14" rx="7" fill="#f4f4f4"/>
+<rect x="84" y="57" width="22" height="14" rx="7" fill="#4b4b4b"/>
+<rect x="22" y="80" width="24" height="14" rx="7" fill="#4b4b4b"/>
+<rect x="50" y="80" width="16" height="14" rx="7" fill="#4b4b4b"/>
+<rect x="70" y="80" width="36" height="14" rx="7" fill="#f4f4f4"/>
+<rect x="69.5" y="24" width="5" height="82" rx="2.5" fill="#e5484d"/>
+<circle cx="72" cy="21" r="8" fill="#e5484d"/>
+<circle cx="72" cy="21" r="3" fill="#141414"/>
+</g></svg><b>Chrono<span>RAG</span></b></a>
+  <span id="store" class="mut" style="margin-inline-start:auto">Loading…</span>
+</claude-header>
+
+<!-- ============================== ASK ============================== -->
+<main id="v-ask">
+<section class="hero"><div class="wrap">
+  <h1>Ask your documents a question for any date.</h1>
+  <form class="askrow" id="askForm">
+    <input type="text" id="q" placeholder="e.g. Could I fly business class on a 9-hour flight in November 2024?" autocomplete="off" aria-label="Question">
+    <button class="btn pri" type="submit" id="askBtn">Ask</button>
+  </form>
+  <div class="chips" id="examples"></div>
+  <div class="controls">
+    <div class="ctl"><span class="mut">Answer with</span><div class="seg" id="modeSeg"><button type="button" data-m="claude" aria-pressed="true">Claude</button><button type="button" data-m="instant" aria-pressed="false">Instant</button></div></div>
+    <div class="ctl"><label for="pin" class="mut">Pin date</label><input type="date" id="pin"><button type="button" class="btn sm hide" id="unpin">Clear</button></div>
+    <div class="ctl"><label for="today" class="mut">Today is</label><input type="date" id="today"></div>
+  </div>
+  <div class="tl">
+    <div class="tlhead"><b>Every document version, in time</b><span class="mut" id="tlHint">Click a track to pin that date</span></div>
+    <div class="tlgrid" id="tlGrid"></div>
+  </div>
+</div></section>
+
+<section class="result"><div class="wrap">
+  <div id="out"><p class="empty">Ask a question above, or try one of the examples. The answer will show which document versions were in force, anything that was overridden or contradicted, and a check of every citation.</p></div>
+</div></section>
+</main>
+
+<!-- ============================== HISTORY ============================== -->
+<main id="v-history" class="page hide"><div class="wrap">
+  <h2>Your question history</h2>
+  <p class="lead">Every question you ask is saved here with its answer, the date it was answered for, and how it was answered. Open one to see it again with its sources and checks.</p>
+  <div class="hbar">
+    <input type="text" id="hSearch" placeholder="Search your questions and answers" aria-label="Search history">
+    <button class="btn" type="button" id="hClear">Clear history</button>
+  </div>
+  <div id="hOut"></div>
+</div></main>
+
+<!-- ============================== TIMELINE ============================== -->
+<main id="v-timeline" class="page hide"><div class="wrap">
+  <h2>How each section changed</h2>
+  <p class="lead">Pick a section to see every version, the dates it was in force, what changed from the version before, and any amendments that overrode it.</p>
+  <div class="pick">
+    <label class="f">Document<select id="tlDoc"></select></label>
+    <label class="f">Section<select id="tlSec"></select></label>
+    <button class="btn" id="tlAsk" type="button">Ask about this section</button>
+  </div>
+  <div id="tlOut"></div>
+</div></main>
+
+<!-- ============================== LIBRARY ============================== -->
+<main id="v-library" class="page hide"><div class="wrap">
+  <h2>Your document library</h2>
+  <p class="lead">Every version of every document lives here. Add a new version instead of editing an old one; ChronoRAG works out the dates each version was in force. Upload Markdown, text, PDF or Word files.</p>
+  <div class="bar">
+    <button class="btn pri" id="newDoc" type="button">New document</button>
+    <label class="btn" for="upload">Upload files</label>
+    <input type="file" id="upload" multiple accept=".md,.markdown,.txt,.pdf,.docx" class="hide">
+    <label class="toggle"><input type="checkbox" id="incSamples" checked> Include the sample Acme documents</label>
+  </div>
+  <div class="drop" id="drop">Drop .md, .txt, .pdf or .docx files here</div>
+  <div id="libErrs"></div>
+  <div id="libOut"></div>
+</div></main>
+
+<dialog id="ed">
+  <form class="dlg" method="dialog" id="edForm">
+    <header><h3 id="edTitle">New document</h3><span id="edMsg" class="mut"></span></header>
+    <div class="body">
+      <div>
+        <div class="fgrid">
+          <label class="f">Document id<input type="text" id="f_doc_id" placeholder="refund-policy"></label>
+          <label class="f">Title<input type="text" id="f_title" placeholder="Refund Policy"></label>
+          <label class="f">Version<input type="number" id="f_version" min="1" value="1"></label>
+          <label class="f">In force from<input type="date" id="f_effective"></label>
+          <label class="f">Type<select id="f_type"><option>policy</option><option>amendment</option><option>handbook</option><option>guideline</option><option>contract</option><option>regulation</option><option>other</option></select></label>
+          <label class="f">Authority (higher wins)<input type="number" id="f_authority" min="1" max="9" value="3"></label>
+          <label class="f">Amends sections (amendments only)<input type="text" id="f_amends" placeholder="refund-policy#2, refund-policy#3"></label>
+          <label class="f">Expires (optional)<input type="date" id="f_expires"></label>
+        </div>
+        <label class="f">Text — start each section with “## 1 Heading”<textarea id="f_body" rows="14" placeholder="## 1 Refund window&#10;Customers can request a refund within 30 days."></textarea></label>
+      </div>
+      <div class="prev"><b>Preview</b><div id="edPrev" class="mut">Sections will appear here.</div></div>
+    </div>
+    <footer>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn sm" type="button" id="edHead">Detect headings</button>
+        <button class="btn sm" type="button" id="edAI">Fill details with Claude</button>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn" type="button" id="edCancel">Cancel</button>
+        <button class="btn pri" type="button" id="edSave">Save</button>
+      </div>
+    </footer>
+  </form>
+</dialog>
+
+<!-- ============================== SCORECARD ============================== -->
+<main id="v-scorecard" class="page hide"><div class="wrap">
+  <h2>Is it answering correctly?</h2>
+  <p class="lead">Test questions with known answers. Each one checks that the right version was used, the expected facts appear, no out-of-date fact leaks in, every citation was in force, and conflicts are flagged only when real. Instant answers are used so results are repeatable.</p>
+  <div class="bar"><button class="btn pri" id="runEval" type="button">Run all tests</button><span class="mut small" id="evalNote"></span></div>
+  <div id="kpis"></div>
+  <h3 style="font-size:20px">Add your own test</h3>
+  <form class="addt" id="addTest">
+    <label class="f">Question<input type="text" id="t_q" placeholder="How many sick days do I get?"></label>
+    <label class="f">Answer must include<input type="text" id="t_in" placeholder="12 days"></label>
+    <label class="f">Must not include<input type="text" id="t_out" placeholder="10 days"></label>
+    <label class="f">Today is<input type="date" id="t_today"></label>
+    <button class="btn" type="submit">Add test</button>
+  </form>
+  <div id="evalOut"></div>
+</div></main>
+
+<!-- ============================== HOW ============================== -->
+<main id="v-how" class="page hide"><div class="wrap">
+  <h2>How an answer is made</h2>
+  <p class="lead">The engine decides what was true on the date; Claude only phrases it, and every sentence is checked afterwards. All of the steps below run in your browser.</p>
+  <div class="steps" id="steps"></div>
+  <h3 style="font-size:20px;margin-bottom:10px">What the source labels mean</h3>
+  <div class="legend">
+    <span><span class="pill">in force</span> governed on that date</span>
+    <span><span class="pill red">overridden</span> displaced by an amendment</span>
+    <span><span class="pill amb">conflicting</span> disagrees with a higher-ranked source</span>
+  </div>
+</div></main>
+
+<nav class="dock" id="dock" aria-label="Views">
+  <div class="dockin" id="dockIn">
+    <a href="#ask">Ask</a><a href="#history">History&nbsp;<span id="histCount" class="mut"></span></a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#scorecard">Scorecard</a><a href="#how">How it works</a>
+  </div>
+  <button type="button" id="dockToggle" aria-expanded="true" aria-controls="dockIn" aria-label="Hide menu">
+    <span id="dockLabel"></span>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </button>
+</nav>
+
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

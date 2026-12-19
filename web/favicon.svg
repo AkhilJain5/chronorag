@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="ChronoRAG"><title>ChronoRAG</title>
+<g transform="translate(0 0) scale(1.0)">
+<rect width="128" height="128" rx="30" fill="#141414"/>
+<rect x="1" y="1" width="126" height="126" rx="29" fill="none" stroke="#ffffff" stroke-opacity=".09" stroke-width="2"/>
+<rect x="22" y="34" width="34" height="14" rx="7" fill="#4b4b4b"/>
+<rect x="60" y="34" width="46" height="14" rx="7" fill="#f4f4f4"/>
+<rect x="22" y="57" width="58" height="14" rx="7" fill="#f4f4f4"/>
+<rect x="84" y="57" width="22" height="14" rx="7" fill="#4b4b4b"/>
+<rect x="22" y="80" width="24" height="14" rx="7" fill="#4b4b4b"/>
+<rect x="50" y="80" width="16" height="14" rx="7" fill="#4b4b4b"/>
+<rect x="70" y="80" width="36" height="14" rx="7" fill="#f4f4f4"/>
+<rect x="69.5" y="24" width="5" height="82" rx="2.5" fill="#e5484d"/>
+<circle cx="72" cy="21" r="8" fill="#e5484d"/>
+<circle cx="72" cy="21" r="3" fill="#141414"/>
+</g>
+</svg>

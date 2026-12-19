@@ -1,0 +1,244 @@
+{
+ "docs": [
+  {
+   "name": "employee_handbook.md",
+   "raw": "---\ndoc_id: employee-handbook\ntitle: Acme Employee Handbook\nversion: 1\neffective: 2024-06-01\ntype: handbook\nauthority: 1\n---\n# Acme Employee Handbook\n\n## 1 Welcome\nThis handbook gives new employees a friendly overview of life at Acme. Where it differs from a formal policy, the formal policy applies.\n\n## 4 Getting reimbursed\nKeep your receipts when you travel for work. Expense claims must be submitted within 60 days of returning from travel through the expense tool.\n\n## 5 Time off\nYou receive 20 days of paid annual leave per year. New parents receive 12 weeks of fully paid parental leave.\n\n## 6 Working hours\nCore hours are 10:00 to 16:00. Outside core hours employees may work flexibly with the agreement of their manager.\n"
+  },
+  {
+   "name": "finance_memo_2024_09.md",
+   "raw": "---\ndoc_id: finance-memo-2024-09\ntitle: Finance Memo FM-2024-09 Temporary Travel Restrictions\nversion: 1\neffective: 2024-09-15\nexpires: 2025-03-31\ntype: amendment\nauthority: 4\namends: travel-policy#3.2\n---\n# Finance Memo FM-2024-09: Temporary Travel Restrictions\n\n## 1 Business class suspension\nWith immediate effect, business class air travel is suspended for all flights regardless of duration. All flights must be booked in economy class or premium economy for flights of 8 hours or longer. This restriction applies until 31 March 2025 and temporarily replaces section 3.2 of the Travel & Expense Policy.\n"
+  },
+  {
+   "name": "leave_policy_v1.md",
+   "raw": "---\ndoc_id: leave-policy\ntitle: Acme Leave Policy\nversion: 1\neffective: 2023-04-01\ntype: policy\nauthority: 3\n---\n# Acme Leave Policy (v1)\n\n## 1 Annual leave\nFull-time employees receive 20 days of paid annual leave per calendar year, accrued monthly.\n\n## 2 Carryover\nUp to 5 days of unused annual leave may be carried over into the next calendar year. Carried-over days expire on 31 March.\n\n## 3 Parental leave\nEmployees who become parents receive 12 weeks of fully paid parental leave, which may be taken within 12 months of the birth or adoption.\n\n## 4 Sick leave\nEmployees receive 10 days of paid sick leave per year. A doctor's note is required for absences longer than 3 days.\n"
+  },
+  {
+   "name": "leave_policy_v2.md",
+   "raw": "---\ndoc_id: leave-policy\ntitle: Acme Leave Policy\nversion: 2\neffective: 2025-01-01\ntype: policy\nauthority: 3\n---\n# Acme Leave Policy (v2)\n\n## 1 Annual leave\nFull-time employees receive 22 days of paid annual leave per calendar year, accrued monthly.\n\n## 2 Carryover\nUp to 10 days of unused annual leave may be carried over into the next calendar year. Carried-over days expire on 30 June.\n\n## 3 Parental leave\nEmployees who become parents receive 16 weeks of fully paid parental leave, which may be taken within 18 months of the birth or adoption.\n\n## 4 Sick leave\nEmployees receive 12 days of paid sick leave per year. A doctor's note is required for absences longer than 5 days.\n\n## 5 Volunteering leave\nEmployees may take 2 days of paid volunteering leave per year for registered charitable activities.\n"
+  },
+  {
+   "name": "travel_policy_v1.md",
+   "raw": "---\ndoc_id: travel-policy\ntitle: Acme Travel & Expense Policy\nversion: 1\neffective: 2023-01-01\ntype: policy\nauthority: 3\n---\n# Acme Travel & Expense Policy (v1)\n\n## 1 Purpose\nThis policy sets out how employees book business travel and claim reimbursement for travel expenses.\n\n## 2.1 Meal allowance\nEmployees travelling overnight receive a daily meal allowance (per diem) of $50. The per diem covers breakfast, lunch, dinner and tips. Alcohol is not reimbursable.\n\n## 2.2 Hotel and lodging\nHotel bookings are capped at $180 per night, excluding taxes. Employees should book through the corporate travel portal where possible.\n\n## 3.2 Air travel class\nEconomy class is required for flights shorter than 6 hours. Business class is permitted for flights of 6 hours or longer.\n\n## 4.1 Receipts\nItemised receipts are required for any single expense over $25.\n\n## 4.2 Submitting expense claims\nExpense claims must be submitted within 60 days of returning from travel. Late claims require approval from the department head.\n"
+  },
+  {
+   "name": "travel_policy_v2.md",
+   "raw": "---\ndoc_id: travel-policy\ntitle: Acme Travel & Expense Policy\nversion: 2\neffective: 2024-01-01\ntype: policy\nauthority: 3\n---\n# Acme Travel & Expense Policy (v2)\n\n## 1 Purpose\nThis policy sets out how employees book business travel and claim reimbursement for travel expenses.\n\n## 2.1 Meal allowance\nEmployees travelling overnight receive a daily meal allowance (per diem) of $65. The per diem covers breakfast, lunch, dinner and tips. Alcohol is not reimbursable.\n\n## 2.2 Hotel and lodging\nHotel bookings are capped at $210 per night, excluding taxes. In high-cost cities (New York, San Francisco, London, Zurich, Tokyo) the cap is $275 per night.\n\n## 3.2 Air travel class\nEconomy class is required for flights shorter than 8 hours. Business class is permitted for flights of 8 hours or longer.\n\n## 4.1 Receipts\nItemised receipts are required for any single expense over $25.\n\n## 4.2 Submitting expense claims\nExpense claims must be submitted within 45 days of returning from travel. Late claims require approval from the department head.\n"
+  },
+  {
+   "name": "travel_policy_v3.md",
+   "raw": "---\ndoc_id: travel-policy\ntitle: Acme Travel & Expense Policy\nversion: 3\neffective: 2025-07-01\ntype: policy\nauthority: 3\n---\n# Acme Travel & Expense Policy (v3)\n\n## 1 Purpose\nThis policy sets out how employees book business travel and claim reimbursement for travel expenses. It also sets out the company's preference for lower-carbon travel.\n\n## 2.1 Meal allowance\nEmployees travelling overnight receive a daily meal allowance (per diem) of $75. The per diem covers breakfast, lunch, dinner and tips. Alcohol is not reimbursable.\n\n## 2.2 Hotel and lodging\nHotel bookings are capped at $225 per night, excluding taxes. In high-cost cities (New York, San Francisco, London, Zurich, Tokyo, Singapore) the cap is $300 per night.\n\n## 3.2 Air travel class\nEconomy class is required for flights shorter than 8 hours. Business class is permitted for flights of 8 hours or longer, but only with written approval from a Vice President.\n\n## 3.3 Rail travel\nFor trips under 500 km, employees must travel by rail where a direct rail connection exists. Standard class rail is the default; first class is permitted for journeys over 3 hours.\n\n## 4.1 Receipts\nDigital receipts are required for every expense, regardless of amount, and must be uploaded to the expense tool.\n\n## 4.2 Submitting expense claims\nExpense claims must be submitted within 30 days of returning from travel. Late claims require approval from the department head and Finance.\n"
+  }
+ ],
+ "gold": [
+  {
+   "q": "What was the meal per diem in March 2023?",
+   "expect_chunk": "travel-policy@v1#2.1",
+   "expect_in_answer": [
+    "$50"
+   ],
+   "forbid_in_answer": [
+    "$65",
+    "$75"
+   ]
+  },
+  {
+   "q": "What is the meal per diem?",
+   "expect_chunk": "travel-policy@v3#2.1",
+   "expect_in_answer": [
+    "$75"
+   ],
+   "forbid_in_answer": [
+    "$50",
+    "$65"
+   ]
+  },
+  {
+   "q": "What was the daily meal allowance on 2024-02-10?",
+   "expect_chunk": "travel-policy@v2#2.1",
+   "expect_in_answer": [
+    "$65"
+   ]
+  },
+  {
+   "q": "What was the hotel cap in 2024?",
+   "expect_chunk": "travel-policy@v2#2.2",
+   "expect_in_answer": [
+    "$210"
+   ],
+   "forbid_in_answer": [
+    "$180",
+    "$225"
+   ]
+  },
+  {
+   "q": "What is the nightly hotel limit in London?",
+   "expect_chunk": "travel-policy@v3#2.2",
+   "expect_in_answer": [
+    "$300"
+   ]
+  },
+  {
+   "q": "Could I fly business class on a 9-hour flight in May 2024?",
+   "expect_chunk": "travel-policy@v2#3.2",
+   "expect_in_answer": [
+    "business class is permitted"
+   ],
+   "forbid_in_answer": [
+    "suspended"
+   ]
+  },
+  {
+   "q": "Could I fly business class on a 9-hour flight in November 2024?",
+   "expect_chunk": "finance-memo-2024-09@v1#1",
+   "expect_in_answer": [
+    "suspended"
+   ]
+  },
+  {
+   "q": "Was business class allowed on long flights as of February 1, 2025?",
+   "expect_chunk": "finance-memo-2024-09@v1#1",
+   "expect_in_answer": [
+    "suspended"
+   ]
+  },
+  {
+   "q": "Can I fly business class on a long-haul flight?",
+   "expect_chunk": "travel-policy@v3#3.2",
+   "expect_in_answer": [
+    "Vice President"
+   ],
+   "forbid_in_answer": [
+    "suspended"
+   ]
+  },
+  {
+   "q": "Can I fly business class on a long-haul flight in April 2025?",
+   "expect_chunk": "travel-policy@v2#3.2",
+   "expect_in_answer": [
+    "8 hours"
+   ],
+   "forbid_in_answer": [
+    "suspended",
+    "Vice President"
+   ]
+  },
+  {
+   "q": "How many days do I have to submit an expense report as of June 2024?",
+   "expect_chunk": "travel-policy@v2#4.2",
+   "expect_in_answer": [
+    "45 days"
+   ],
+   "expect_conflict": true
+  },
+  {
+   "q": "What is the deadline for submitting expense claims?",
+   "expect_chunk": "travel-policy@v3#4.2",
+   "expect_in_answer": [
+    "30 days"
+   ],
+   "expect_conflict": true
+  },
+  {
+   "q": "What was the expense claim deadline in 2023?",
+   "expect_chunk": "travel-policy@v1#4.2",
+   "expect_in_answer": [
+    "60 days"
+   ],
+   "expect_conflict": false
+  },
+  {
+   "q": "Do I need receipts for a $10 taxi?",
+   "expect_chunk": "travel-policy@v3#4.1",
+   "expect_in_answer": [
+    "every expense"
+   ]
+  },
+  {
+   "q": "Did I need a receipt for a $10 taxi in 2023?",
+   "expect_chunk": "travel-policy@v1#4.1",
+   "expect_in_answer": [
+    "$25"
+   ]
+  },
+  {
+   "q": "Should I take the train for a 300 km trip?",
+   "expect_chunk": "travel-policy@v3#3.3",
+   "expect_in_answer": [
+    "rail"
+   ]
+  },
+  {
+   "q": "How long is parental leave?",
+   "expect_chunk": "leave-policy@v2#3",
+   "expect_in_answer": [
+    "16 weeks"
+   ],
+   "expect_conflict": true
+  },
+  {
+   "q": "How long was parental leave in 2024?",
+   "expect_chunk": "leave-policy@v1#3",
+   "expect_in_answer": [
+    "12 weeks"
+   ],
+   "forbid_in_answer": [
+    "16 weeks"
+   ],
+   "expect_conflict": false
+  },
+  {
+   "q": "How much annual leave could I carry over in 2024?",
+   "expect_chunk": "leave-policy@v1#2",
+   "expect_in_answer": [
+    "5 days"
+   ],
+   "expect_conflict": false
+  },
+  {
+   "q": "How many days of annual leave do I get?",
+   "expect_chunk": "leave-policy@v2#1",
+   "expect_in_answer": [
+    "22 days"
+   ],
+   "expect_conflict": true
+  },
+  {
+   "q": "How many sick days do I get?",
+   "expect_chunk": "leave-policy@v2#4",
+   "expect_in_answer": [
+    "12 days"
+   ]
+  },
+  {
+   "q": "Is there volunteering leave?",
+   "expect_chunk": "leave-policy@v2#5",
+   "expect_in_answer": [
+    "2 days"
+   ]
+  },
+  {
+   "q": "What changed in the hotel cap between 2023 and August 2025?",
+   "expect_mode": "diff",
+   "expect_in_answer": [
+    "$180",
+    "$225"
+   ]
+  },
+  {
+   "q": "How has the per diem changed since 2023?",
+   "expect_mode": "diff",
+   "expect_in_answer": [
+    "$50",
+    "$75"
+   ]
+  },
+  {
+   "q": "How did parental leave change between 2024 and 2025?",
+   "expect_mode": "diff",
+   "expect_in_answer": [
+    "12 weeks",
+    "16 weeks"
+   ]
+  }
+ ]
+}
