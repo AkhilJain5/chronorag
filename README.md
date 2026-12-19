@@ -425,4 +425,10 @@ The mark shows three rows of document-version bars sliced by a red **as-of curso
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+ChronoRAG is proprietary software. All rights reserved.
+
+The source code is publicly available for viewing and evaluation purposes. Use of the software is permitted only under the terms specified in the [LICENSE](LICENSE) file.
+
+Copying, modifying, redistributing, sublicensing, or commercially exploiting this software without prior written permission is strictly prohibited.
+
+For licensing inquiries or commercial permissions, please contact the copyright holder.
